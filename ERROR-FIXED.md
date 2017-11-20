@@ -24,3 +24,5 @@ set it to one minute…
 [postgres] > alter system set idle_in_transaction_session_timeout='1min';
 ALTER SYSTEM
 ```
+
+### [Queries to mail_message are slow](https://github.com/odoo/odoo/issues/6733)
