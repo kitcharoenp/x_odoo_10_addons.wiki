@@ -39,3 +39,13 @@ rm -Rf $DEL_DIR
 ```
 sudo chmod +x odoo10_rsync_backup
 ```
+### Postgres Database Backup
+* Switch to postgres user
+```
+$ sudo su postgres
+```
+* Backup Database
+```
+pg_dump -Ft productions170820 > productions170820.bak
+```
+
