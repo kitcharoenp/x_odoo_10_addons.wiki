@@ -53,4 +53,7 @@ $ sudo su postgres
 ```
 $ pg_dump -Ft productions170820 > productions170820.bak
 ```
-
+### Restore a database with pg_restore
+```
+$ pg_restore -d db_name /path/to/your/file/dump_name.tar -c -U db_user
+```
