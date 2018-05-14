@@ -54,6 +54,30 @@ $ sudo su postgres
 $ pg_dump -Ft productions170820 > productions170820.bak
 ```
 ### Restore a database with pg_restore
+Create the `productions170820` database for restore
 ```
-$ pg_restore -d db_name /path/to/your/file/dump_name.tar -c -U db_user
+$ psl
+psql (10.3 (Ubuntu 10.3-1.pgdg16.04+1), server 9.6.8)
+Type "help" for help.
+
+postgres=# CREATE DATABASE productions170820;
+
+postgres=#\l
+                                     List of databases
+       Name        |  Owner   | Encoding |  Collate   |   Ctype    |   Access privileges   
+-------------------+----------+----------+------------+------------+-----------------------
+ postgres          | postgres | UTF8     | en_GB.utf8 | en_GB.utf8 | 
+ productions       | odoo     | UTF8     | en_GB.utf8 | en_GB.utf8 | 
+ productions170820 | odoo     | UTF8     | en_GB.utf8 | en_GB.utf8 | 
+ template0         | postgres | UTF8     | en_GB.utf8 | en_GB.utf8 | =c/postgres          +
+                   |          |          |            |            | postgres=CTc/postgres
+ template1         | postgres | UTF8     | en_GB.utf8 | en_GB.utf8 | postgres=CTc/postgres+
+                   |          |          |            |            | =c/postgres
+(5 rows)
+
+postgres=#\q
+```
+Restore databases using `pg_restore`
+```
+$ pg_restore --db_name productions170820 --verbose /opt/productions170820.bak
 ```
