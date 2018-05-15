@@ -51,5 +51,5 @@ sudo apt-get install python-gevent -y
 
 ### The Odoo cmis addon and the Python cmislib library
 ```
-pip install 'cmislib>=0.6'
+sudo pip install 'cmislib>=0.6'
 ```
