@@ -27,7 +27,16 @@ python-dateutil pyyaml psycopg2 psutil html2text docutils lxml \
 pillow reportlab ninja2 requests gdata XlsxWriter vobject \
 python-openid pyparsing pydot mock mako Jinja2 ebaysdk feedparser \ 
 xlwt psycogreen suds-jurko pytz pyusb greenlet xlrd 
-
+```
+### Install python libraries
+```
+sudo apt-get install python3-suds
+```
+### Install other required packages
+```
+sudo apt-get install node-clean-css -y
+sudo apt-get install node-less -y
+sudo apt-get install python-gevent -y
 ```
 ### Less CSS via nodejs
 ```
