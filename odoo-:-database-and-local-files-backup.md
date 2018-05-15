@@ -87,3 +87,7 @@ postgres=# alter database productions170820 owner to odoo;
 ALTER DATABASE
 postgres=#
 ```
+### Change the owner of source code
+```
+chown -R odoo:odoo from_odoo_app/ from_odoo_oca/ odoo/ x_odoo_10_addons/
+```
