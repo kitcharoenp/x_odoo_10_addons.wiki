@@ -30,17 +30,11 @@ xlwt psycogreen suds-jurko pytz pyusb greenlet xlrd
 ```
 sudo apt-get install python3-suds
 ```
-### Installing Less CSS via nodejs
-Install nodejs v4.x if system had a newer remove its with
-`sudo apt-get purge --auto-remove nodejs` . The new version cause web display not proper.
+### Installing nodejs and npm
 ```
-$ sudo curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
 $ sudo apt-get install nodejs  -y
 $ sudo apt-get install npm -y
-$ sudo npm install -g less
-$ sudo npm install -g less-plugin-clean-css
 ```
-
 
 ### Install other required packages
 ```
