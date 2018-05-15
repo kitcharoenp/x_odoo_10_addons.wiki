@@ -38,10 +38,11 @@ sudo apt-get install node-clean-css -y
 sudo apt-get install node-less -y
 sudo apt-get install python-gevent -y
 ```
-### Less CSS via nodejs
+### Installing Less CSS via nodejs
 ```
-$ sudo apt-get install -y npm
+$ sudo apt-get install nodejs npm -y
 $ sudo npm install -g less
+$ sudo npm install -g less-plugin-clean-css
 ```
 ### The Odoo cmis addon and the Python cmislib library
 ```
