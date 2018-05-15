@@ -23,3 +23,9 @@ Attributes | Superuser, Create role, Create DB, Replication, Bypass RLS
 Member of  | {}
 postgres=#
 ```
+### Change owner
+```
+postgres=# alter database productions170820 owner to odoo;
+ALTER DATABASE
+postgres=#
+```
