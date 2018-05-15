@@ -1,7 +1,6 @@
 ### Install Dependencies
 ```
-$ apt-get install libjpeg-dev curl wget git python-pip gdebi-core python-dev \
-libxml2-dev libxslt1-dev zlib1g-dev libldap2-dev libsasl2-dev
+$ apt-get install libjpeg-dev curl wget git python-pip gdebi-core python-dev libxml2-dev libxslt1-dev zlib1g-dev libldap2-dev libsasl2-dev
 ```
 ### Installing Python 3 + pip3
 ```
