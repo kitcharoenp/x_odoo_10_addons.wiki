@@ -53,3 +53,8 @@ sudo apt-get install python-gevent -y
 ```
 sudo pip install 'cmislib>=0.6'
 ```
+
+```
+sudo apt remove odoo
+sudo adduser --system --home=/opt/odoo --group odoo
+```
