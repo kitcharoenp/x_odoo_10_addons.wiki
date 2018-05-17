@@ -1,3 +1,5 @@
+Other about LXD please read  [The LXD 2.0: Blog post series](https://blog.ubuntu.com/2016/03/14/the-lxd-2-0-story-prologue?_ga=2.125470346.1863509385.1526544521-1781512536.1524629669?_ga=2.125470346.1863509385.1526544521-1781512536.1524629669)
+
 ### Enable Programmable Completion Features
 Check your `/root/.bashrc` file for these lines
 ```
