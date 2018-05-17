@@ -1,4 +1,4 @@
-### Local Files Backup
+### Local Files and Database Backup
 * Make the `odoo10_rsync_backup` script file in the `/etc/cron.daily`.
 
 ```
@@ -21,6 +21,14 @@ rm -rf $DST/*
 
 # redirect stdout/stderr to a file
 exec &> ${DST}/backup_log_${DATE}.log
+
+# Backup postgres database
+
+# Use pg_dump backup the productions170820 database in tar format
+su - -c 'pg_dump -Ft productions170820 > /var/lib/postgresql/productions170820.tar' postgres
+
+# Move the backup from postgres dir to bacup directory
+mv /var/lib/postgresql/productions170820.tar $DST
 
 # rsync command backup
 rsync -azP --delete /opt/odoo $DST
