@@ -1,14 +1,14 @@
 ### Install Dependencies
 ```
-$ apt-get install libjpeg-dev curl wget git python-pip gdebi-core python-dev libxml2-dev libxslt1-dev zlib1g-dev libldap2-dev libsasl2-dev
+apt-get install libjpeg-dev curl wget git python-pip gdebi-core python-dev libxml2-dev libxslt1-dev zlib1g-dev libldap2-dev libsasl2-dev
 ```
 ### Installing Python 3 + pip3
 ```
-$ sudo apt-get install python3 python3-pip -y 
+sudo apt-get install python3 python3-pip -y 
 ```
 ### Install tool packages
 ```
-$ sudo apt-get install wget git bzr python-pip gdebi-core -y
+sudo apt-get install wget git bzr python-pip gdebi-core -y
 ```
 ### Install python packages
 ```
@@ -22,8 +22,8 @@ sudo apt-get install python3-suds
 ```
 ### Installing nodejs and npm
 ```
-$ sudo apt-get install nodejs  -y
-$ sudo apt-get install npm -y
+sudo apt-get install nodejs  -y
+sudo apt-get install npm -y
 ```
 
 ### Install other required packages
