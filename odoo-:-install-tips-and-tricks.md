@@ -1,3 +1,11 @@
+### Install Odoo11 From the Debian Nightly Repository
+for other version find in [Odoo Nightly builds](https://nightly.odoo.com/)
+
+```
+wget -O - https://nightly.odoo.com/odoo.key | apt-key add -
+echo "deb http://nightly.odoo.com/11.0/nightly/deb/ ./" >> /etc/apt/sources.list
+apt-get update && apt-get install odoo
+```
 ### Install Less CSS via nodejs and npm
 
 ```	
