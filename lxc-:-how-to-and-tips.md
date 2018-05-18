@@ -15,3 +15,13 @@ For the further read [LXD 2.0: Your first LXD container](https://blog.ubuntu.com
 ```
 lxc launch ubuntu:16.04 odoo11
 ```
+### Enable Normal password SSH access into Container
+The default config for sshd is to allow only Public Key Authentication access. Normal password access (PasswordAuthentication) is not configured. To enable normal password access:
+
+```
+$ sudo lxc exec container_name bash
+root@ct01:~$ vim /etc/ssh/sshd_config
+
+#Uncomment:
+PasswordAuthentication yes
+```
