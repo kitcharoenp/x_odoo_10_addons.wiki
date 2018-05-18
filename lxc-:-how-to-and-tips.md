@@ -27,7 +27,7 @@ PasswordAuthentication yes
 ```
 
 ### Setting Up Public Key Authentication for SSH
-The following simple steps from this [link](https://www.ssh.com/ssh/public-key-authentication)
+The following simple steps come from [Public Key Authentication for SSH](https://www.ssh.com/ssh/public-key-authentication)
 > 1. Key pair is created (typically by the user). This is typically done with `ssh-keygen`.
 ```
 $ ssh-keygen -t rsa -b 4096
