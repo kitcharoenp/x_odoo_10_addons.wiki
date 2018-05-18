@@ -29,4 +29,41 @@ PasswordAuthentication yes
 ### Setting Up Public Key Authentication for SSH
 The following simple steps from this [link](https://www.ssh.com/ssh/public-key-authentication)
 > 1. Key pair is created (typically by the user). This is typically done with `ssh-keygen`.
+```
+$ ssh-keygen -t rsa -b 4096
+Generating public/private rsa key pair.
+Enter file in which to save the key (/home/ubuntu/.ssh/id_rsa): 
+Enter passphrase (empty for no passphrase): 
+Enter same passphrase again: 
+Your identification has been saved in /home/ubuntu/.ssh/id_rsa.
+Your public key has been saved in /home/ubuntu/.ssh/id_rsa.pub.
+The key fingerprint is:
+SHA256:9T21orMa9KaBmvyAvfRqXvKyblTyVD0pfLkl26Ik4Mw ubuntu@odoo11
+The key's randomart image is:
++---[RSA 4096]----+
+|        . . o    |
+|     .   + B .   |
+|    + . . + B   .|
+|     E + o = o ..|
+|      = S.. o.o. |
+|    o. .o.. . .. |
+|   ..= o o =     |
+|    o+X   = o    |
+|    =X=+ o..     |
++----[SHA256]-----+
+```
+
 > 2. Private key stays with the user (and only there), while the public key is sent to the server. Typically with the `ssh-copy-id` utility.
+
+```
+$ ssh-copy-id -i ~/.ssh/id_rsa.pub ubuntu@10.254.162.133
+/usr/bin/ssh-copy-id: INFO: Source of key(s) to be installed: "/home/kitcharoenp/.ssh/id_rsa.pub"
+/usr/bin/ssh-copy-id: INFO: attempting to log in with the new key(s), to filter out any that are already installed
+/usr/bin/ssh-copy-id: INFO: 1 key(s) remain to be installed -- if you are prompted now it is to install the new keys
+ubuntu@10.254.162.133's password: 
+
+Number of key(s) added: 1
+
+Now try logging into the machine, with:   "ssh 'ubuntu@10.254.162.133'"
+and check to make sure that only the key(s) you wanted were added.
+```
