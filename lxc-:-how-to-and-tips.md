@@ -25,3 +25,8 @@ root@ct01:~$ vim /etc/ssh/sshd_config
 #Uncomment:
 PasswordAuthentication yes
 ```
+
+### Setting Up Public Key Authentication for SSH
+The following simple steps from this [link](https://www.ssh.com/ssh/public-key-authentication)
+> 1. Key pair is created (typically by the user). This is typically done with `ssh-keygen`.
+> 2. Private key stays with the user (and only there), while the public key is sent to the server. Typically with the `ssh-copy-id` utility.
