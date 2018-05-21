@@ -97,3 +97,12 @@ Copying containers between hosts
 lxc copy foo:c1 c2
 ```
 For more about this please read [LXD 2.0: Remote hosts and container migration](https://stgraber.org/2016/04/12/lxd-2-0-remote-hosts-and-container-migration-612/)
+
+## NAT the container to outside by iptable
+```
+sudo iptables -t nat -v -L -n --line-number 
+sudo iptables -t nat -A PREROUTING -d {host_ip} -p tcp --dport {host_port} -j DNAT --to-destination {container_ip}:{container_port}
+sudo iptables -t nat -v -L -n --line-number 
+...
+sudo dpkg-reconfigure iptables-persistent
+```
