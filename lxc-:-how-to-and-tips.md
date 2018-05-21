@@ -70,6 +70,23 @@ and check to make sure that only the key(s) you wanted were added.
 
 ### Failed to set LXC config: lxc.pts=1024
 The error you’re getting is because LXD 2.0.11 doesn’t know how to interact with the liblxc 3.0.0 you installed from the PPA. [Further read](https://discuss.linuxcontainers.org/t/lxc-list-showing-containers-in-error-state/1685/3) 
+```
+$ sudo apt policy liblxc1
+liblxc1:
+  Installed: 3.0.0-0ubuntu2~ubuntu16.04.1~ppa1
+  Candidate: 3.0.0-0ubuntu2~ubuntu16.04.1~ppa1
+  Version table:
+ *** 3.0.0-0ubuntu2~ubuntu16.04.1~ppa1 500
+        500 http://ppa.launchpad.net/ubuntu-lxc/lxc-stable/ubuntu xenial/main amd64 Packages
+        100 /var/lib/dpkg/status
+     2.0.8-0ubuntu1~16.04.2 500
+        500 http://th.archive.ubuntu.com/ubuntu xenial-updates/main amd64 Packages
+     2.0.7-0ubuntu1~16.04.2 500
+        500 http://security.ubuntu.com/ubuntu xenial-security/main amd64 Packages
+     2.0.0-0ubuntu2 500
+        500 http://th.archive.ubuntu.com/ubuntu xenial/main amd64 Packages
+
+```
 * Remove the PPA from /etc/apt/sources.list.d
 * Run apt update
 * Run apt install liblxc1=2.0.8-0ubuntu1~16.04.2
