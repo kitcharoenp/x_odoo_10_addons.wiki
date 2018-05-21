@@ -47,6 +47,9 @@ rm -Rf $DEL_DIR
 ```
 sudo chmod +x odoo10_rsync_backup
 ```
+### Rsync files from host to container
+Do following [this wiki](https://github.com/kitcharoenp/x_odoo_10_addons/wiki/lxc-:-rsync-files-from-host-to-container)
+
 ### Restore a database with pg_restore
 Create the `productions170820` database for restore
 ```
