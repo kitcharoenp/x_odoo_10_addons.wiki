@@ -12,7 +12,7 @@ $ chmod +x fake-ssh
 
 ### Run Rsync
 ```
-$ rsync -avPz /opt/odoo10_backup/odoo -e ~/fake-ssh odoo10:/opt/
+$ rsync -avPz /opt/odoo10_backup/2018-05-21/ -e ~/fake-ssh odoo10:/opt/
 ...
 odoo/setup/win32/static/pixmaps/openerp-slogan.bmp
         106,554 100%  132.56kB/s    0:00:00 (xfr#62456, to-chk=0/67391)
