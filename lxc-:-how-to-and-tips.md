@@ -90,3 +90,10 @@ liblxc1:
 * Remove the PPA from /etc/apt/sources.list.d
 * Run apt update
 * Run apt install liblxc1=2.0.8-0ubuntu1~16.04.2
+
+### Copying containers
+Copying containers between hosts
+```
+lxc copy foo:c1 c2
+```
+For more about this please read [LXD 2.0: Remote hosts and container migration](https://stgraber.org/2016/04/12/lxd-2-0-remote-hosts-and-container-migration-612/)
