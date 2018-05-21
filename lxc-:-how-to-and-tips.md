@@ -67,3 +67,9 @@ Number of key(s) added: 1
 Now try logging into the machine, with:   "ssh 'ubuntu@10.254.162.133'"
 and check to make sure that only the key(s) you wanted were added.
 ```
+
+### Failed to set LXC config: lxc.pts=1024
+The error you’re getting is because LXD 2.0.11 doesn’t know how to interact with the liblxc 3.0.0 you installed from the PPA. [Further read](https://discuss.linuxcontainers.org/t/lxc-list-showing-containers-in-error-state/1685/3) 
+* Remove the PPA from /etc/apt/sources.list.d
+* Run apt update
+* Run apt install liblxc1=2.0.8-0ubuntu1~16.04.2
