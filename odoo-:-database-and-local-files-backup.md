@@ -87,7 +87,7 @@ postgres=#\q
 ```
 Restore databases using `pg_restore`
 ```
-$ pg_restore --db_name productions170820 --verbose /opt/productions170820.bak
+$ pg_restore --dbname productions170820 --verbose /opt/productions170820.bak
 ```
 Change Owner Database to odoo user
 ```
