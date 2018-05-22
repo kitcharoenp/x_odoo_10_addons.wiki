@@ -37,3 +37,10 @@ postgres=# SELECT name, setting FROM pg_settings WHERE name like '%track%';
 (6 rows)
 postgres=#
 ```
+### Thresholds and Scale Factors Setting in `postgresql.conf`
+```
+autovacuum_vacuum_scale_factor = 0
+autovacuum_vacuum_threshold = 5000
+autovacuum_analyze_scale_factor = 0
+autovacuum_analyze_threshold = 5000
+``
