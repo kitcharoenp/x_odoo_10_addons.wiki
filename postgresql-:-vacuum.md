@@ -8,6 +8,8 @@ This wiki get some infomatin from blog [Monitoring PostgreSQL VACUUM processes](
 SELECT relname, n_dead_tup FROM pg_stat_user_tables;
 ```
 * [**Table disk usage**](https://www.datadoghq.com/blog/postgresql-vacuum-monitoring/#table-disk-usage)
+
+Query shows you the table that is using the most disk space in your database
 ```
 SELECT 
        relname AS "table_name", 
