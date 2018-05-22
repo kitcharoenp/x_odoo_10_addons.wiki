@@ -106,3 +106,9 @@ sudo iptables -t nat -v -L -n --line-number
 ...
 sudo dpkg-reconfigure iptables-persistent
 ```
+
+### Clear Linux Memory Buffer Cache
+[Further read](https://www.tecmint.com/clear-ram-memory-cache-buffer-and-swap-space-on-linux/)
+```
+sync; echo 1 > /proc/sys/vm/drop_caches
+```
