@@ -3,6 +3,7 @@ This wiki get some infomatin from blog [Monitoring PostgreSQL VACUUM processes](
 **Vacuuming** is a necessary aspect of maintaining a healthy and efficient PostgreSQL database. PostgreSQL’s built-in **autovacuuming** feature provides another benefit over manual vacuuming.  It periodically runs an ANALYZE process to gather the latest statistics about frequently updated tables.
 
 ### Verify Autovacuuming Turned on
+Read more details on [Investigating common VACUUM-related issues](https://www.datadoghq.com/blog/postgresql-vacuum-monitoring/#investigating-common-vacuum-related-issues)
 ```
 postgres=# SELECT name, setting FROM pg_settings WHERE name like '%autovacuum%';
                 name                 |  setting  
