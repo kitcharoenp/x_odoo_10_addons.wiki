@@ -2,6 +2,25 @@ This wiki get some infomatin from blog [Monitoring PostgreSQL VACUUM processes](
 
 **Vacuuming** is a necessary aspect of maintaining a healthy and efficient PostgreSQL database. PostgreSQL’s built-in **autovacuuming** feature provides another benefit over manual vacuuming.  It periodically runs an ANALYZE process to gather the latest statistics about frequently updated tables.
 
+### **VACUUM metrics to monitor**
+* [**Dead rows**](https://www.datadoghq.com/blog/postgresql-vacuum-monitoring/#dead-rows) 
+```
+SELECT relname, n_dead_tup FROM pg_stat_user_tables;
+```
+* [**Table disk usage**](https://www.datadoghq.com/blog/postgresql-vacuum-monitoring/#table-disk-usage)
+```
+SELECT 
+       relname AS "table_name", 
+       pg_size_pretty(pg_table_size(C.oid)) AS "table_size" 
+FROM 
+       pg_class C 
+LEFT JOIN pg_namespace N ON (N.oid = C.relnamespace) 
+WHERE nspname NOT IN ('pg_catalog', 'information_schema') AND nspname !~ '^pg_toast' AND relkind IN ('r') 
+ORDER BY pg_table_size(C.oid) 
+DESC LIMIT 1;
+```
+
+
 ### Verify Autovacuuming Turned on
 Read more details on [Investigating common VACUUM-related issues](https://www.datadoghq.com/blog/postgresql-vacuum-monitoring/#investigating-common-vacuum-related-issues)
 * [The autovacuum process is disabled on your database](https://www.datadoghq.com/blog/postgresql-vacuum-monitoring/#is-autovacuum-running)
