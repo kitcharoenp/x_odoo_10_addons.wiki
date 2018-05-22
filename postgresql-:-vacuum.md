@@ -21,7 +21,10 @@ WHERE nspname NOT IN ('pg_catalog', 'information_schema') AND nspname !~ '^pg_to
 ORDER BY pg_table_size(C.oid) 
 DESC LIMIT 1;
 ```
-
+* [**Last time (auto)vacuum ran**](https://www.datadoghq.com/blog/postgresql-vacuum-monitoring/#last-time-autovacuum-ran)
+```
+SELECT relname, last_vacuum, last_autovacuum FROM pg_stat_user_tables;
+```
 
 ### Verify Autovacuuming Turned on
 Read more details on [Investigating common VACUUM-related issues](https://www.datadoghq.com/blog/postgresql-vacuum-monitoring/#investigating-common-vacuum-related-issues)
