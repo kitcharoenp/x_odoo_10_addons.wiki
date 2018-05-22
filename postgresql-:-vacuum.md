@@ -38,6 +38,7 @@ postgres=# SELECT name, setting FROM pg_settings WHERE name like '%track%';
 postgres=#
 ```
 ### Thresholds and Scale Factors Setting in `postgresql.conf`
+Solution is disable the **scale factor** then trigger the cleanup after generating 5000 dead tuples. The cleanup is triggered whenever the number of dead tuples (see as **pg_stat_all_tables.n_dead_tup**) exceeds. This instruction from [Autovacuum Tuning Basics](https://blog.2ndquadrant.com/autovacuum-tuning-basics/)  
 ```
 autovacuum_vacuum_scale_factor = 0
 autovacuum_vacuum_threshold = 5000
