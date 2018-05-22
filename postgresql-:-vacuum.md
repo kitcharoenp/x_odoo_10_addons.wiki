@@ -4,6 +4,11 @@ This wiki get some infomatin from blog [Monitoring PostgreSQL VACUUM processes](
 
 ### Verify Autovacuuming Turned on
 Read more details on [Investigating common VACUUM-related issues](https://www.datadoghq.com/blog/postgresql-vacuum-monitoring/#investigating-common-vacuum-related-issues)
+* [The autovacuum process is disabled on your database](https://www.datadoghq.com/blog/postgresql-vacuum-monitoring/#is-autovacuum-running)
+* [The autovacuum process is disabled on one or more tables](https://www.datadoghq.com/blog/postgresql-vacuum-monitoring/#autovacuum-may-be-disabled-on-certain-tables)
+* [Autovacuuming settings aren’t keeping pace with updates](https://www.datadoghq.com/blog/postgresql-vacuum-monitoring/#autovacuuming-settings-aren-t-keeping-pace-with-updates)
+* [Lock conflicts](https://www.datadoghq.com/blog/postgresql-vacuum-monitoring/#vacuums-are-running-into-lock-conflicts)
+* [Long-running open transactions](https://www.datadoghq.com/blog/postgresql-vacuum-monitoring/#longrunning-open-transactions)
 ```
 postgres=# SELECT name, setting FROM pg_settings WHERE name like '%autovacuum%';
                 name                 |  setting  
