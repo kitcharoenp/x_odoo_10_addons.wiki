@@ -1,0 +1,1 @@
+**Vacuuming** is a necessary aspect of maintaining a healthy and efficient PostgreSQL database.
