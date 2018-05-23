@@ -76,3 +76,9 @@ autovacuum_vacuum_threshold = 5000
 autovacuum_analyze_scale_factor = 0
 autovacuum_analyze_threshold = 5000
 ``
+### Throttling
+Further read on [Autovacuum Tuning Basics](https://blog.2ndquadrant.com/autovacuum-tuning-basics/)
+> What we generally do is increasing the cost_limit parameter, e.g. to 1000 (or 2000), which increases the throughput by 5x (or 10x).
+```
+autovacuum_vacuum_cost_limit = 1000
+```
