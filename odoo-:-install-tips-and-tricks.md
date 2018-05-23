@@ -26,3 +26,5 @@ DAEMON=/opt/odoo/odoo/openerp-server
 NAME=odoo-server
 DESC=oodo-server
 ```
+### Graph View
+In the Odoo the graph view rendering by `D3.js`. You could see in `graph_view.js` and `graph_widget.js` in the `web` module
