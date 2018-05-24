@@ -112,3 +112,7 @@ sudo dpkg-reconfigure iptables-persistent
 ```
 sync; echo 1 > /proc/sys/vm/drop_caches
 ```
+### Linux: add a existing user to existing group
+Add a **ubuntu** user to the **odoo** group
+```usermod -a -G odoo ubuntu```
+
