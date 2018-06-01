@@ -24,5 +24,16 @@ set it to one minute…
 [postgres] > alter system set idle_in_transaction_session_timeout='1min';
 ALTER SYSTEM
 ```
+### `ir.ui.view.write()` with unknown fields: **`load_xmlid`**
+In manifest file place the filter view before action_window which call
+filter xml.
+```
+...
+'data': [
+	'views/x_vehicle_odometer_filter_view.xml',
+        'actions/x_vehicle_odometer_act_window.xml',
+        'views/x_vehicle_odometer_form_view.xml',
+...
+```
 
 ### [Queries to mail_message are slow](https://github.com/odoo/odoo/issues/6733)
