@@ -28,3 +28,6 @@ DESC=oodo-server
 ```
 ### Graph View
 In the Odoo the graph view rendering by `D3.js`. You could see in `graph_view.js` and `graph_widget.js` in the `web` module
+
+### Rendering  for Thai characters
+use `apt-get install libthai0 xfonts-thai` [link](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/2087)
