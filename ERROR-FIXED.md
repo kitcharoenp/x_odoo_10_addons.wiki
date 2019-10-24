@@ -2,7 +2,7 @@
 * check the product.uom **Rounding Precision**
 
 
-### ERROR: could not obtain lock on row in relation "ir_cron"
+### Could not obtain lock on row in relation "ir_cron"
 ```
 max_cron_threads = 1
 ```
